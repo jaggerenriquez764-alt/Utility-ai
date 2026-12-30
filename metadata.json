@@ -1,0 +1,8 @@
+{
+  "name": "Utility AI",
+  "description": "Smart Tools. One Place. Create, convert, translate, summarize and generate with powerful AI and utility tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
