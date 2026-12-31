@@ -5,6 +5,9 @@ import { Button } from '../components/ui/Button';
 import { Tool } from '../types';
 import { useFavorites } from '../hooks/useFavorites';
 import { cn } from '../lib/utils';
+import { AdSmartlink } from '../components/AdSmartlink';
+import { AdBanner } from '../components/AdBanner';
+import { ADSTERRA_ADS } from '../config/ads';
 
 interface ToolPageLayoutProps {
   tool: Tool;
@@ -51,6 +54,13 @@ export function ToolPageLayout({ tool, children }: ToolPageLayoutProps) {
 
       <div className="bg-card border border-border rounded-xl shadow-sm p-6 md:p-8">
         {children}
+      </div>
+
+      <div className="mt-8 space-y-6">
+        <AdSmartlink ad={ADSTERRA_ADS.smartlink1} variant="card" />
+        <div className="flex justify-center xl:hidden">
+          <AdBanner ad={ADSTERRA_ADS.banner160x300_1} />
+        </div>
       </div>
     </div>
   );

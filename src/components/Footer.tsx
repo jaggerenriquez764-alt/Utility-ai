@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Box } from 'lucide-react';
+import { AdSmartlink } from './AdSmartlink';
+import { ADSTERRA_ADS } from '../config/ads';
 
 export function Footer() {
   return (
@@ -22,6 +24,7 @@ export function Footer() {
         <span className="text-muted-foreground/50 hidden md:inline">|</span>
         <span className="text-muted-foreground cursor-not-allowed" title="Placeholder">Privacy</span>
         <span className="text-muted-foreground cursor-not-allowed" title="Placeholder">Terms</span>
+        <AdSmartlink ad={ADSTERRA_ADS.smartlink1} variant="link" />
       </div>
       <div className="mt-8 text-xs text-muted-foreground/60">
         &copy; {new Date().getFullYear()} Utility AI. All rights reserved. Version 1.0.0

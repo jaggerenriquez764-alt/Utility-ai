@@ -8,6 +8,9 @@ import { ArrowRight, Box, Clock, Heart, Search } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Button } from '../components/ui/Button';
 import { useLocalStorage } from '../hooks/useLocalStorage';
+import { AdSmartlink } from '../components/AdSmartlink';
+import { AdBanner } from '../components/AdBanner';
+import { ADSTERRA_ADS } from '../config/ads';
 
 export function Home() {
   const navigate = useNavigate();
@@ -142,6 +145,11 @@ export function Home() {
         </section>
       </div>
 
+      {/* Sponsored Resource */}
+      <section aria-label="Sponsored recommendation">
+        <AdSmartlink ad={ADSTERRA_ADS.smartlink1} variant="card" />
+      </section>
+
       {/* Categories */}
       <section className="space-y-6 pt-6 border-t border-border">
         <div className="flex items-center justify-between">
@@ -156,6 +164,11 @@ export function Home() {
           ))}
         </div>
       </section>
+
+      {/* Mobile / Tablet Banner */}
+      <div className="flex justify-center xl:hidden pt-2">
+        <AdBanner ad={ADSTERRA_ADS.banner160x300_1} />
+      </div>
     </div>
   );
 }
